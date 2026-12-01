@@ -19,7 +19,7 @@ I am a Ph.D. student in Computer Science at the **University of Southern Califor
 My research aims to build **socially intelligent AI agents** that understand, simulate, and shape **human decision-making and social influence** — in negotiation, persuasion, and collaboration — while staying grounded in how real people think and behave. My work spans:
 
 - **AI Agents** — multi-agent systems, strategic reasoning, tool-augmented agents, policy learning, and LLM post-training.
-- **Human-Centered AI** — human behavior simulation, persona- and personality-conditioned agents, and human-referenced evaluation of behavioral fidelity.
+- **Human-Centered AI** — human–AI decision-making and collaboration, human behavior simulation, persona- and personality-conditioned agents, and human-referenced evaluation of behavioral fidelity.
 - **Multimodal AI** — multimodal interaction modeling and affective computing.
 
 I am a **founding organizer** of the [Workshop on Social Influence in Conversations (SICon)](https://aclanthology.org/venues/sicon/), which I have co-organized for all three editions to date — **ACL 2023, EMNLP 2024, and ACL 2025** (Program Chair, 2025).
