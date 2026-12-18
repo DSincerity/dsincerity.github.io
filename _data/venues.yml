@@ -1,5 +1,7 @@
 "EMNLP":
   color: "#0f766e"
+"ICLR":
+  color: "#0369a1"
 "ACL":
   color: "#3730a3"
 "AAAI":
